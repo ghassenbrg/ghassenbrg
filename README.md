@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://ghassen.io" target="_blank" rel="noreferrer">
-    <img src="./assets/profile-banner.png" alt="Ghassen Bargougui — Application Engineer in Fukuoka, Japan, focused on backend engineering, platform engineering, and AI" width="100%" />
+    <img src="./assets/ghassen-builder-cover.png" alt="An abstract ink version of Ghassen at his laptop, with small code, slide, video, and server sketches." width="680" />
   </a>
 </p>
 
@@ -20,11 +20,11 @@
   <a href="mailto:ghassen.brg16@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Ghassen" /></a>
 </p>
 
-## What I’m building
+## <img src="./assets/ink-build.svg" width="24" height="24" alt="" /> What I’m building
 
 I’m an Application Engineer in Fukuoka, Japan, with a bias for systems that are reliable in production and pleasant to work on. My interests sit at the intersection of backend services, developer platforms, cloud automation, and practical AI.
 
-## Featured projects
+## <img src="./assets/ink-projects.svg" width="24" height="24" alt="" /> Featured projects
 
 | Project | What it is |
 | --- | --- |
@@ -33,14 +33,14 @@ I’m an Application Engineer in Fukuoka, Japan, with a bias for systems that ar
 | **[Pockito](https://github.com/ghassenbrg/pockito)** | Personal budget-management application with dedicated backend and frontend projects. |
 | **[Traffic Forward](https://github.com/ghassenbrg/traffic-forward)** | Spring Boot / Java 25 reverse-forwarding service for API routing, request auditing, and path rewriting. |
 
-## Exploring
+## <img src="./assets/ink-explore.svg" width="24" height="24" alt="" /> Exploring
 
 - Production-ready backend and distributed systems
 - Platform engineering, cloud automation, and observability
 - AI-assisted developer tools and product experiences
 - Open-source projects with a high bar for documentation and usability
 
-## Toolbox
+## <img src="./assets/ink-tools.svg" width="24" height="24" alt="" /> Toolbox
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,angular,vue,nuxtjs,ts,nodejs,kafka,kubernetes,gcp,githubactions,docker,postgres,mysql,mongodb,git,linux" alt="Java, Spring, Angular, Vue, Nuxt, TypeScript, Node.js, Kafka, Kubernetes, GCP, GitHub Actions, Docker, PostgreSQL, MySQL, MongoDB, Git, and Linux" />
