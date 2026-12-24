@@ -1,16 +1,29 @@
 # README visuals
 
-The original README wording and sections are preserved. The visual changes are limited to a compact cover and four small orange heading icons.
+The profile README uses the look of [ghassen.io](https://ghassen.io): rounded colour tiles
+(royal blue `#2447e6`, sun yellow `#ffd24a`, tangerine `#ff7a45`, sky `#8fd0ff`, ink `#17152b`)
+and the Open Runde typeface.
 
-- `ghassen-builder-cover.png`: abstract personal builder illustration, generated with the built-in imagegen tool. Uses the Mr. Snib brush language and photo-to-ink-mascot abstraction, with Ghassen's short swept hairstyle and hoodie/vest cues; no facial hair or realistic facial anatomy.
-- `ink-build.svg`, `ink-projects.svg`, `ink-explore.svg`, `ink-tools.svg`: small native SVG line accents, drawn directly in code. Orange `#FF6B2D`, rounded strokes, displayed at 24 pixels.
-- `profile-banner.png`: original cover, preserved for reference.
+## `profile/` (what the README shows)
 
-## Final cover generation prompt
+Every picture is one self-contained SVG. GitHub shows a README picture without letting it load
+anything else, so the font (subset to the letters used) and the screenshots are embedded.
+Motion is plain CSS inside the SVG and stops for people who ask for reduced motion.
 
-Use case: illustration-story. Asset: personal GitHub profile README cover, panoramic 1800 x 600 (3:1). New illustration with no lettering.
-References: image 1 is Ghassen's photo, supplying ONLY short swept dark hairstyle and dark vest/pale hoodie identity cues, not facial anatomy or realism. Image 2 is an approved photo-to-mascot reference, supplying abstraction level and bold ink brush drawing; do not copy its long hair, earrings, outfit, or setting. Image 3 is Mr. Snib model sheet supplying bold rounded stroke grammar, minimal expressive face, flat fills, cream/black/orange palette; don't copy its bald mascot or sheet layout.
-Draw one entirely ABSTRACT personalized builder mascot: big cream circular face with heavy organic black rim, two tiny solid oval eyes and a small simple cheerful smile, no nose, lips, skin shading, realistic brows, facial anatomy, moustache or beard. A few broad black brush shapes on top suggest Ghassen's short side-swept hair. Compact rounded charcoal vest/hoodie torso with light cream hood, mitten hands, simple curved black limbs. All body parts cartoon abstract; no realistic human rendering. This personal character is distinct from bald Mr. Snib.
-Scene: the little builder sits at a chunky illustrated laptop at the left third of a continuous workbench, one hand raised with a small orange spark of an idea. Across the right half, a whimsical short path of orange dashed arrows leads from a code window to a simple stack of editable slide pages, a browser player frame and a few connected server cubes. Quiet tiny cup by laptop, very pale peach shapes behind props, no cityscape and no corporate setting. This is a playful maker's corner showing code becoming useful projects. Let the mascot and a few props read strongly at 850px width.
-Composition: single airy panoramic scene, clean visual hierarchy, left 40% character/laptop, right 50% organized drawing of tools, ample negative space, no frame, no panels, essential artwork within 90% bounds. Confident thick rounded black brush contours with subtle striation, flat cream and orange fills, warm ivory #FFF8EF, ink #111111, vivid orange #FF6B2D, pale peach #FFE4D2. No golden halo, no realistic shading. Absolutely no lettering, logos, watermarks, signatures or tiny UI text.
+- `hero-light.svg`, `hero-dark.svg`: the banner. The dark one shows Fukuoka at dusk.
+- `<product>-light.svg`, `<product>-dark.svg`: one tile per product, 640 x 440. The README shows
+  them 419 px wide, so two sit side by side on a desktop and they stack on a phone.
+- `stat-*.svg`, `button-*.svg`, `icon-*.svg`: the four figures, the link buttons and the heading marks.
 
+## `src/` (what they are built from)
+
+- `build.py` writes everything in `profile/`. Run `python3 assets/src/build.py`
+  (needs `pip install fonttools brotli pillow`). Texts, colours and layout are in that file.
+- `fonts/`: Open Runde, under the SIL Open Font License (`OFL-Open-Runde.txt`).
+- `art/`: the miniature of Fukuoka, by day and at dusk (generated artwork).
+- `work/`: product icons and screenshots, the same ones ghassen.io shows.
+
+## Earlier visuals, kept for reference
+
+`ghassen-builder-cover.png`, `ink-*.svg` and `profile-banner.png` belong to earlier versions of
+the README and are no longer shown.
